@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>  اهلا وسهلا بكم </title>
+  <title>المقدام للمقاولات والبناء الحديث</title>
   <style>
     :root{
       --bg:#0f172a;
@@ -15,6 +15,8 @@
       --phone-hover:#0ea57a;
       --map:#facc15;
       --map-hover:#eab308;
+      --whatsapp:#25D366;
+      --whatsapp-hover:#1ebe5d;
     }
     *{box-sizing:border-box}
     body{
@@ -50,7 +52,7 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .fb-btn, .phone-btn, .map-btn{
+    .fb-btn, .phone-btn, .map-btn, .whatsapp-btn{
       display:inline-flex;
       align-items:center;
       gap:12px;
@@ -83,7 +85,13 @@
     }
     .map-btn:hover{ background:var(--map-hover); transform: translateY(-1px); }
 
-    .fb-icon, .phone-icon, .map-icon{
+    .whatsapp-btn{
+      background:var(--whatsapp);
+      box-shadow: 0 8px 18px rgba(37,211,102,.35);
+    }
+    .whatsapp-btn:hover{ background:var(--whatsapp-hover); transform: translateY(-1px); }
+
+    .fb-icon, .phone-icon, .map-icon, .whatsapp-icon{
       width:26px; height:26px; display:block;
     }
 
@@ -114,21 +122,17 @@
       </a>
 
       <!-- زر رقم الهاتف -->
-      <a class="phone-btn" href="tel:07736265039" aria-label="اتصال">
+      <a class="phone-btn" href="tel:07726619308" aria-label="اتصال">
         <svg class="phone-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
           <path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.05-.24 11.72 11.72 0 003.68.59 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.25a1 1 0 011 1 11.72 11.72 0 00.59 3.68 1 1 0 01-.24 1.05l-2.2 2.2z"/>
         </svg>
         اتصل بنا
       </a>
 
-      <!-- زر الموقع -->
-      <a class="map-btn" href="https://www.google.com/maps?q=33.3128,44.3615" target="_blank" rel="noopener noreferrer" aria-label="الموقع">
-        <svg class="map-icon" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5c-1.38 0-2.5-1.121-2.5-2.5S10.62 6.5 12 6.5s2.5 1.121 2.5 2.5S13.38 11.5 12 11.5z"/>
-        </svg>
-        الموقع
-      </a>
-    </div>
-  </main>
-</body>
-</html>
+      <!-- زر واتساب -->
+<a class="whatsapp-btn" href="https://wa.me/9647726619308" target="_blank" aria-label="واتساب">
+  <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.01 2.99C8.82 2.99 2.99 8.82 2.99 16.01c0 2.66.69 5.17 1.91 7.37L2 30l6.8-2.01a13.04 13.04 0 007.21 2.1c7.19 0 13.01-5.83 13.01-13.02 0-7.19-5.82-13.08-13.01-13.08zm0 23.92c-2.41 0-4.64-.71-6.51-1.94l-.46-.29-4.03 1.2 1.2-3.91-.3-.48A10.88 10.88 0 015.1 16.01c0-5.98 4.89-10.88 10.91-10.88S26.9 10.03 26.9 16.01c0 6.02-4.9 10.9-10.89 10.9zM21.16 19.45c-.31-.16-1.84-.91-2.13-1.01-.29-.11-.5-.16-.7.16-.2.31-.8 1.01-.98 1.22-.18.2-.36.22-.67.06-.31-.16-1.3-.48-2.48-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.13-.63.13-.13.31-.36.47-.54.16-.18.2-.31.31-.52.1-.2.05-.39-.03-.54-.08-.16-.7-1.68-.95-2.3-.25-.6-.5-.5-.7-.5l-.6-.01c-.2 0-.52.07-.79.36-.27.29-1.03 1-.99 2.43.04 1.43 1.04 2.82 1.18 3.01.14.2 2.05 3.14 4.96 4.4 2.91 1.26 2.91.84 3.44.79.53-.05 1.73-.71 1.98-1.39.25-.68.25-1.27.18-1.39-.07-.12-.27-.19-.58-.36z"/>
+  </svg>
+  واتساب
+</a>
